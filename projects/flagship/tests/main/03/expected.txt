@@ -1,0 +1,23 @@
+route: A -> G
+stops: 5
+transfers: 1
+M1: A -> D
+M3: D -> G
+route: B -> G
+stops: 4
+transfers: 1
+M1: B -> D
+M3: D -> G
+route: C -> G
+stops: 3
+transfers: 1
+M1: C -> D
+M3: D -> G
+route: E -> G
+stops: 2
+transfers: 1
+M2: E -> F
+M3: F -> G
+route: A -> A
+stops: 0
+transfers: 0

@@ -1,0 +1,6 @@
+add line M4;Yellow Line;G;H
+lines
+stats
+del line M4
+stats
+quit

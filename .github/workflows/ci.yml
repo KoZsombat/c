@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  fixtures:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the runner parses
+        run: python -m py_compile tools/check.py
+      - name: Validate suites and fixtures
+        run: |
+          python - <<'PY'
+          import glob, os, sys
+          errors = []
+          cases = 0
+          for suite in glob.glob('weeks/week*') + glob.glob('projects/*'):
+              tests = os.path.join(suite, 'tests')
+              if not os.path.isdir(tests):
+                  continue
+              for task in os.listdir(tests):
+                  task_dir = os.path.join(tests, task)
+                  if not os.path.isdir(task_dir):
+                      continue
+                  sub = [d for d in os.listdir(task_dir)
+                         if os.path.isdir(os.path.join(task_dir, d))]
+                  if not sub:
+                      errors.append(f'{task_dir}: no cases')
+                  for case in sub:
+                      cases += 1
+                      exp = os.path.join(task_dir, case, 'expected.txt')
+                      if not os.path.isfile(exp):
+                          errors.append(f'{exp}: missing')
+                      args = os.path.join(task_dir, case, 'args.txt')
+                      if os.path.isfile(args):
+                          with open(args, encoding='utf-8') as f:
+                              if len(f.read().strip().splitlines()) > 1:
+                                  errors.append(f'{args}: more than one line')
+          if errors:
+              print('\n'.join(errors))
+              sys.exit(1)
+          print(f'fixtures ok ({cases} cases)')
+          PY
+      - name: Runner finds all suites (student sources absent)
+        run: python tools/check.py all

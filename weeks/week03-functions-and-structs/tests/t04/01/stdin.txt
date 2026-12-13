@@ -1,0 +1,4 @@
+3
+Anna 90
+Bela 50
+Csilla 50

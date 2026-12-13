@@ -1,0 +1,8 @@
+1 Anna 90
+2 Bela 45
+3 Csilla 70
+4 Denes 55
+1. Anna (90)
+2. Csilla (70)
+average: 65.00
+passed: 3 / 4

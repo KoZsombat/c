@@ -1,0 +1,2 @@
+count=100
+id=42 name=name42 score=99.50

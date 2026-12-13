@@ -1,0 +1,5 @@
+# Small network for the scripted tests.
+# Format: LINE <id>;<display name>;<station>;<station>;...
+LINE M1;Red Line;A;B;C;D
+LINE M2;Blue Line;C;E;F
+LINE M3;Green Line;D;F;G

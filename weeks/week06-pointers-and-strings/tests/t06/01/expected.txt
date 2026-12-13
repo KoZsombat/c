@@ -1,0 +1,6 @@
+ok 0
+ok -7
+ok 7
+bad
+bad
+bad

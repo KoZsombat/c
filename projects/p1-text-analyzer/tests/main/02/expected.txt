@@ -1,0 +1,6 @@
+lines: 0
+words: 0
+chars: 0
+longest: - (0)
+average word length: 0.00
+top:

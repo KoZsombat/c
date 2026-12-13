@@ -1,0 +1,4 @@
+1 Anna 90
+4 Csilla 50
+average: 70.00
+passed: 2 / 2

@@ -1,0 +1,10 @@
+lines: 1
+words: 5
+chars: 21
+longest: the (3)
+average word length: 3.00
+top:
+1. the 2
+2. and 1
+3. cat 1
+4. dog 1

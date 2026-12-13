@@ -1,0 +1,6 @@
+find A|G
+find B|G
+find C|G
+find E|G
+find A|A
+quit

@@ -1,0 +1,6 @@
+# Fictional Budapest-style network (ASCII names only).
+LINE M1;Metro 1;Ujpest-kozpont;Ujpest-varoskapu;Gyongyosi utca;Forgach utca;Arpad hid;Dozsa Gyorgy ut;Lehel ter;Nyugati;Arany Janos utca;Deak Ferenc ter;Ferenciek tere;Kalvin ter;Corvin negyed;Semmelweis Klinikak;Nagyvarad ter;Ecseri ut;Pottyos utca;Hatar ut;Kobanya-Kispest
+LINE M2;Metro 2;Ors vezer tere;Pillango utca;Keleti;Blaha Lujza ter;Astoria;Deak Ferenc ter;Batthyany ter;Szell Kalman ter;Deli palyaudvar
+LINE M3;Metro 3;Kobanya-Kispest;Hatar ut;Pottyos utca;Ecseri ut;Nagyvarad ter;Semmelweis Klinikak;Corvin negyed;Kalvin ter;Deak Ferenc ter;Arany Janos utca;Nyugati;Lehel ter;Dozsa Gyorgy ut;Arpad hid;Forgach utca;Gyongyosi utca;Ujpest-varoskapu;Ujpest-kozpont
+LINE M4;Metro 4;Kelenfold;Bikas park;Ujbuda-kozpont;Moricz Zsigmond korter;Szent Gellert ter;Fovam ter;Kalvin ter;Rakoczi ter;II. Janos Pal papa ter;Keleti
+LINE 7E;Bus 7E;Blaha Lujza ter;Astoria;Deak Ferenc ter;Szent Istvan bazilika;Arany Janos utca;Nyugati;Lehel ter;Dozsa Gyorgy ut;Arpad hid;Forgach utca;Gyongyosi utca;Ujpest-varoskapu;Ujpest-kozpont

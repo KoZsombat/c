@@ -1,0 +1,7 @@
+list
+find Ann
+add Zoltan 555
+list
+del Ann
+list
+quit

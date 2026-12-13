@@ -1,0 +1,8 @@
+lines: 1
+words: 2
+chars: 7
+longest: one (3)
+average word length: 3.00
+top:
+1. one 1
+2. two 1

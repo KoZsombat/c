@@ -1,0 +1,5 @@
+4
+Anna 90
+Bela 70
+Csilla 90
+Denes 60

@@ -1,0 +1,44 @@
+# build output
+.build/
+*.exe
+*.o
+*.obj
+*.dll
+*.a
+*.so
+*.dylib
+a.out
+app
+program
+*.gcda
+*.gcno
+*.dSYM/
+
+# generated at runtime by the flagship / tasks
+favorites.txt
+records.bin
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# editors
+.vscode/
+.idea/
+*.swp
+*~
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# temporary build tools and extracted course material (not part of the repo)
+_build/
+_prog1_src/
+_verify/
+prog1-tutorial/

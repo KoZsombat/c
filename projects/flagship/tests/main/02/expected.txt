@@ -1,0 +1,13 @@
+C
+lines: M1,M2
+neighbors: B,D,E
+B
+D
+E
+A
+lines: M1
+neighbors: B
+C
+1. C (2 lines)
+2. D (2 lines)
+3. F (2 lines)

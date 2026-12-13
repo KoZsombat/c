@@ -1,0 +1,3 @@
+int x; // hi
+/* block */ int y;
+char *s = "// not";

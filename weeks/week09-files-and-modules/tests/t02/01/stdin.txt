@@ -1,0 +1,4 @@
+# comment
+port=8080
+host=example
+debug=1

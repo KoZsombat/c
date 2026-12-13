@@ -1,0 +1,16 @@
+added M4
+M1: Red Line (4 stops) A -> D
+M2: Blue Line (3 stops) C -> F
+M3: Green Line (3 stops) D -> G
+M4: Yellow Line (2 stops) G -> H
+lines: 4
+stations: 8
+transfers: 4
+average stops per line: 3.00
+longest line: M1 (4 stops)
+deleted M4
+lines: 3
+stations: 7
+transfers: 3
+average stops per line: 3.33
+longest line: M1 (4 stops)

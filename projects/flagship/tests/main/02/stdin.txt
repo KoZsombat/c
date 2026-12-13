@@ -1,0 +1,6 @@
+info C
+near C
+info A
+prefix C
+top 3
+quit
